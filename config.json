@@ -1,3 +1,10 @@
 {
-    "savePath":"C:\\Users\\frkho\\Videos\\BOARD"
+    "savePath":"C:\\Users\\frkho\\Videos\\BOARD",
+    "resetShortcut":"Control-n",
+    "saveShortcut":"Control-s",
+    "changeModeShortcut":"Control-w",
+    "openFolderShortcut":"Control-o",
+    "setTransparencyShortcut":"Control-a",
+    "openSettingsShortcut":"Control-p",
+    "exitApp":"Escape"
 }
